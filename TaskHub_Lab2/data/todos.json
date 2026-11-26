@@ -1,0 +1,42 @@
+[
+    {
+        "text": "приготувати їсти",
+        "completed": true,
+        "deadline": "2026-11-26"
+    },
+    {
+        "text": "зробити презентацію до практики",
+        "completed": false,
+        "deadline": "2026-11-30"
+    },
+    {
+        "text": "переписати лекцію",
+        "completed": true,
+        "deadline": "2026-11-28"
+    },
+    {
+        "text": "прочитати 10 стор. книги",
+        "completed": false,
+        "deadline": "2026-11-28"
+    },
+    {
+        "text": "підготуватися до заліку",
+        "completed": false,
+        "deadline": "2026-11-29"
+    },
+    {
+        "text": "записати головну інформ. з теми 8",
+        "completed": false,
+        "deadline": "2026-12-01"
+    },
+    {
+        "text": "пройти тести",
+        "completed": false,
+        "deadline": "2026-12-04"
+    },
+    {
+        "text": "виконати тест №11",
+        "completed": true,
+        "deadline": "2026-11-26"
+    }
+]
